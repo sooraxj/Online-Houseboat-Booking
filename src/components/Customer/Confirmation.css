@@ -1,0 +1,57 @@
+/* Confirmation.css */
+
+.confirmation-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    margin-top: 10%;
+  }
+  
+  .confirmation-content {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+  }
+  
+  .confirmation-content .check {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 130px; /* Adjust the size of the circle */
+    height: 130px; /* Adjust the size of the circle */
+    background-color: #4caf50; /* Green color for circle */
+    border-radius: 50%;
+    margin: 0 auto 20px;
+  }
+  
+  .confirmation-content i {
+    color: #fff; /* Set the color of the checkmark inside the circle */
+  }
+  
+  .confirmation-content h2 {
+    color: #15033bf7;
+    font-weight: bold;
+  }
+  
+  .confirmation-content p {
+    color: #333;
+    margin-bottom: 20px;
+  }
+  .cnf-primary {
+    background-color: #4caf50; /* Green color for button */
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .cnf-primary:hover {
+    background-color: #45a049; /* Darker green color on hover */
+  }
+  

@@ -1,0 +1,550 @@
+@media print
+{
+
+.pdf-styles
+{
+  width:50%;
+  height: 100%;
+  position:absolute;
+  top:10px;
+  left:5px;
+}
+.pdf-styles table
+{
+
+  position: absolute;
+  top:10%;
+  left:5%;
+ width:100px;
+  border: 3px solid black;
+ 
+  border-collapse: collapse;
+}
+}
+
+.app
+{
+  width:100%;
+}
+.p {
+  width: 30%;
+  height: 90%;
+  position: absolute;
+  right: 0px;
+  top: 10%;
+  background-color: burlywood;
+}
+.admininstrative-head
+{
+  
+  border-top: 5px solid white;
+  
+  background-color: rgb(69, 69, 186);
+  position: relative;
+  top: 5px;
+  left: 0px;
+  width: 100%;
+  height: 80px;
+}
+
+.head {
+  background-color: midnightblue;
+  position:relative;
+  top:0px;
+  left: 0px;
+  width: 100%;
+  height: 80px;
+
+ 
+  overflow: hidden;
+}
+
+.head-button {
+  width: 10%;
+  background-color: transparent;
+  color: aliceblue;
+  border: none;
+  font-size: 100%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-right: 5px;
+ float: right;
+}
+
+.login-div {
+  width: 30%;
+  height: 50%;
+  position: fixed;
+  top: 20%;
+  left: 35%;
+  border: solid;
+  border-width: 5px;
+  border-color:brown;
+  border-radius: 5px;
+  z-index: 2;
+  background-color: midnightblue;
+ 
+}
+
+
+
+.login-div h1 {
+  text-align: center;
+  margin-bottom: 10%;
+  color:aliceblue;
+}
+
+.login-div input {
+  height: 10%;
+  width: 80%;
+  margin-left: 10%;
+  margin-bottom: 10%;
+  border-width: 2px;
+}
+
+.login-div input[type='submit'] {
+  border-radius: 10px;
+}
+
+
+.signup-div {
+  width: 40%;
+  height: 70%;
+  position: fixed;
+  top:20%;
+  z-index: 2;
+  left: 30%;
+  border: solid;
+  border-width: 5px;
+  border-color: midnightblue;
+  border-radius: 5px;
+  background-color:whitesmoke;
+  overflow: hidden;
+}
+.signup-div h1
+{
+  text-align: center;
+  color: midnightblue;
+  
+}
+.signup-div input
+{
+  width:40%;
+  height:100%;
+  align-items: center;
+  float: right;
+  position: relative;
+  margin-right: 5%;
+  margin-bottom: 0px;
+  border-color: midnightblue;
+}
+.signup-div input[type='submit']
+{
+  border-radius: 10px;
+  width:50%;
+  height:7%;
+  position: absolute;
+  top:80%;
+  left:25%;
+}
+
+
+.signup-div label
+{
+  margin-left: 4%;
+}
+.signup-div-row
+{
+  font-size: 140%;
+  
+  height:6%;
+margin-bottom: 2px;
+}
+.profile-div
+{
+  width:25%;
+  height:auto;
+  position:absolute;
+  z-index:2;
+  top:80px;
+  right:0%;
+  border:none;
+  background-color:white;
+  border-radius: 5px;
+}
+.addstaff-div
+{
+  width:70%;
+  height: 70%;
+  border: 5px solid midnightblue;
+  position:absolute;
+  z-index:2;
+  top:20%;
+  left:15%;
+  background-color:whitesmoke;
+}
+.addstaff-div input[type='submit'] {
+  border-radius: 20px;
+  width:25%;
+  height:8%;
+  position: relative;
+  left:37.5%;
+  background-color: midnightblue;
+  color:white;
+  float:none;
+}
+.addstaff-div table
+{
+  width:100%;
+  height:100%;
+ 
+}
+.addstaff-div th
+{
+ height:35%;
+  
+}
+.addstaff-div input
+{
+float:right;
+  width:60%;
+  height:60%;
+  align-items: center;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  position: relative;
+  margin-right: 3%;
+  
+}
+
+
+.addstaff-div label
+{
+  margin-left: 3%;
+  float: left;
+}
+.addstaff-div h1
+{
+  text-align: center;
+  color: midnightblue;
+}
+
+.addstaff-div select
+{
+
+  width:28%;
+  height:100%;
+  align-items: center;
+  
+  position: relative;
+  margin-left: 2%;
+ 
+}
+
+.adminhome
+{
+  position: relative;
+  top:0%;
+width:100%;
+left:0%;
+height:1000px;
+background-color:aliceblue;
+
+}
+.count-div
+{
+  width:20%;
+  height:40%;
+  background-color:aliceblue;
+  margin-left: 2%;
+  margin-right: 2%;
+  margin-top: 2%;
+  border:5px solid orange;
+color:midnightblue;
+float:inline-start;
+}
+.sidepanel-div
+{
+
+    position: fixed;
+    left:0;
+    top:80px;
+    z-index:30;
+    border: solid;
+    border-width: 5px;
+   background-color:steelblue;
+    width:22%;
+    border-color:cornsilk;
+    height: 83%;
+    overflow-y:scroll;
+}
+.sidepanel-div h1
+
+{
+color:black;
+font-size:larger;
+}
+.sidepanel-div button
+{
+color:blueviolet;
+font-size:larger;
+width:80%;
+margin-bottom: 5px;
+margin-left: 10%;
+}
+.idk
+{
+  position: relative;
+}
+
+  .addpackage-div
+  {
+    width:40%;
+    height: 70%;
+    border: 5px solid midnightblue;
+    position:absolute;
+    
+    top:20%;
+    left:30%;
+    background-color:whitesmoke;
+  }
+  .addpackage-div input
+{
+
+  width:60%;
+  height:30px;
+  align-items: center;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  position: relative;
+  margin-left: 2%;
+  float: right;
+  margin-right:5%;
+  margin-bottom: 5%;
+}
+.addpackage-div label
+{
+  float: left;
+}
+.addpackage-div table
+{
+  width:80%;
+
+   margin-left: 10%;
+ 
+   
+}
+.addpackage-div h1
+{
+margin-bottom: 5%;
+margin-top: 5%;
+}
+.addpackage-div input[type='submit']
+{
+  width:40%;
+  position: absolute;
+  left:30%;
+  color:brown;
+}
+@media screen {
+  
+
+.view
+{
+  position: relative;
+  left:10%;
+  top:0;
+  height:auto;
+  width:80%;
+  }
+
+.view table
+{
+  width:80%;
+  border: 3px solid black;
+  margin-bottom: 10%;
+  margin-left: 10%;
+  border-collapse: collapse;
+
+}
+.view th
+{
+  background-color:lightslategrey;
+  height:30px;
+  border: 3px solid black;
+  
+}
+.view td
+{
+  border: 3px solid black;
+  
+}
+}
+.addcategory-div
+{
+  width:40%;
+  height: 70%;
+  border: 5px solid midnightblue;
+  position:absolute;
+  
+  top:20%;
+  left:30%;
+  background-color:whitesmoke;
+}
+.addcategory-div table
+{
+  width:90%;
+
+  margin-left: 7%;
+}
+.addcategory-div input
+{
+
+  width:60%;
+  height:30px;
+  align-items: center;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  position: relative;
+  margin-left: 2%;
+  float: right;
+  margin-right:5%;
+  margin-bottom: 5%;
+}
+.addcategory-div label
+{
+  float: left;
+ 
+}
+.addcategory-div h1
+{
+  margin-bottom: 5%;
+margin-top: 5%;
+}
+.addcategory-div input[type='submit']
+{
+  width:40%;
+  position: absolute;
+  left:30%;
+  color:brown;
+}
+
+.addsubcategory-div
+{
+  width:40%;
+  height: 70%;
+  border: 5px solid midnightblue;
+  position:absolute;
+  
+  top:20%;
+  left:30%;
+  background-color:whitesmoke;
+}
+.addsubcategory-div h1
+{
+  margin-bottom: 5%;
+  margin-top: 5%;
+}
+.addsubcategory-div table
+{
+  width:90%;
+
+  margin-left: 7%;
+}
+.addsubcategory-div label
+{
+  float: left;
+ 
+}
+.addsubcategory-div input, .addsubcategory-div select
+{
+
+  width:40%;
+  height:30px;
+  align-items: center;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  position: relative;
+  margin-left: 2%;
+  float: right;
+  margin-right:5%;
+  margin-bottom: 5%;
+}
+.addsubcategory-div input[type='submit']
+{
+  width:40%;
+  position: absolute;
+  left:30%;
+  color:brown;
+}
+.addcycle-div
+{
+  width:40%;
+  height: 70%;
+  border: 5px solid midnightblue;
+  position:absolute;
+  
+  top:20%;
+  left:30%;
+  background-color:whitesmoke;
+}
+.addcycle-div table
+{
+width:80%;
+
+ margin-left: 10%;
+
+ 
+}
+.addcycle-div input
+{
+
+width:60%;
+height:30px;
+align-items: center;
+border-top: none;
+border-left: none;
+border-right: none;
+position: relative;
+margin-left: 2%;
+float: right;
+margin-right:5%;
+margin-bottom: 5%;
+}
+.addcycle-div label
+{
+float: left;
+}
+
+.addcycle-div h1
+{
+margin-bottom: 5%;
+margin-top: 5%;
+}
+.addcycle-div input[type='submit']
+{
+width:40%;
+position: absolute;
+left:30%;
+color:brown;
+}
+.select-package-div{
+  width:100vw;
+  height: 90vh;
+
+}
+.package-box
+{
+  border:5px solid orange;
+  color:midnightblue;
+  float:inline-start;
+  width:20%;
+  height:40%;
+margin-left: 5px;
+margin-right: 5px;
+}
+

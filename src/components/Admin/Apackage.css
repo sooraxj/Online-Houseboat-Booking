@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.apackage-form {
+    margin-top: 8%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-left: 40%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 450px;
+}
+
+
+.apackage-gradient-text {
+    margin-top: 5%;
+    font-size: 44px;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #061098, #e52e71);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+}
+
+.apackage-Underline{
+    width:100px;
+    height:8px;
+    background: #061098;
+    border-radius: 9px;
+    margin-left: 38%;
+}
+
+.apackage-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #ccc; 
+    transition: border-color 0.3s;
+}
+
+.apackage-form input[type="text"],
+.apackage-form input[type="number"],
+.apackage-form input[type="file"],
+.apackage-form textarea.form-control,
+.apackage-form select.form-control  {
+    width: 90%;
+    margin-left: 5%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc; 
+    border-radius: 0%;
+    background-color: #ffffff;
+}
+
+.apackage-form input.form-control, .apackage-form textarea.form-control,.apackage-form select.form-control {
+    margin-top: 15%;
+}
+
+.apackage-form input.form-control:focus ,.apackage-form textarea.form-control:focus,.apackage-form select.form-control:focus {
+    border-color: #130335ee;
+    outline: none;
+    box-shadow: none;
+}
+
+button.apackage-submit-button {
+    margin-top: 15%;
+    background: linear-gradient(to right, #061098, #e52e71);
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 16px 32px; 
+    border-radius: 8px; 
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 18px; 
+    font-weight: bold;
+    margin-bottom: 10%;
+    margin-left: 25%;
+}
+
+button.apackage-submit-button:hover {
+    background: linear-gradient(to right, #1d0465, #dc2cb5);
+}
+
+

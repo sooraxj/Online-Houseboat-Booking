@@ -1,0 +1,92 @@
+
+.Refund-main{
+    padding-bottom: 20px;
+}
+.Refund-container {
+    margin-top: 10%;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width:50%;
+    margin-left: 26%;
+  }
+  
+  .Refund-container h2{
+    text-align: center;
+    font-size: 38px;
+    padding-bottom: 8px;
+    margin-bottom: 50px;
+    background: linear-gradient(90deg, hsla(259, 100%, 41%, 1)  10% , hsla(185, 70%, 45%, 1)50%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2%;
+  }
+
+  
+  .refund-amount {
+    font-size: 24px;
+    background:  hsla(185, 70%, 45%, 1);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  .Refund-btn {
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    text-decoration: none;
+  }
+  
+  .btn:hover {
+    background-color: #333;
+  }
+  
+  .pbtn {
+    margin-left: 46%;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: green;
+    color: #fff;
+    transition: background-color 0.3s;
+  }
+  
+  .pbtn:hover {
+    background-color: white;
+    text-decoration: none;
+    font-weight: bold;
+    color: green;
+  }
+  
+  .Refund-rules{
+    margin-top: 15%;
+  }
+
+  .Refund-table-container{
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .Refund-rules h3{
+    font-weight: bold;
+  }
+
+ 

@@ -1,0 +1,118 @@
+.ucust-body {
+    font-family: Arial, sans-serif;
+    /* background: linear-gradient(to right, #061098, #e52e71); */
+    /* background-image: url(/src/OBHS/images/houseboat.webp); */
+    /* background-repeat: no-repeat; */
+    /* background-size: 110%;   */
+    margin: 0;
+    padding: 0;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    /* height: 100vh; */
+}
+
+
+.ucust-form {
+    margin-top: 6%;
+    margin-left: 25%;
+    background-color: #fff;
+    background-image: linear-gradient(to top, #dfe9f3 0%, white 100%);
+    width: 65%;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.row h4{
+    text-align: center;
+}
+
+.ucust-gradient-text {
+    margin-top: 5%;
+    font-size: 44px;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #061098, #e52e71);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+}
+
+.ucust-Underline{
+    width:100px;
+    height:8px;
+    background: #061098;
+    border-radius: 9px;
+    margin-left: 42%;
+}
+
+.ucust-form input,.ucust-form select,input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #ccc; 
+    transition: border-color 0.3s;
+    background-image: linear-gradient(to top, #dfe9f3 0%, white 100%);
+
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+select.form-control,
+textarea {
+    width: 90%;
+    margin-left: 5%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc; 
+    border-radius: 0%;
+}
+
+.ucust-form input.form-control {
+    margin-top: 8%;
+}
+
+.ucust-form input.form-control:focus,.ucust-form select.form-control:focus {
+    border-color: #130335ee;
+    outline: none;
+    box-shadow: none;
+}
+
+
+button.ucust-submit-button {
+    margin-top: 3%;
+    background: linear-gradient(to right, #061098, #e52e71);
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 16px 32px; 
+    border-radius: 8px; 
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 18px; 
+    font-weight: bold;
+}
+
+button.ucust-submit-button:hover {
+    background: linear-gradient(to right, #1d0465, #dc2cb5);
+}
+
+.ucust-form input[type="date"] {
+    color:black;
+}   
+
+.form-control.ucust-status{
+    margin-top: 2%;
+    width: 93%;
+    margin-left: 35px;
+}
+

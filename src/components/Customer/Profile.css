@@ -1,0 +1,115 @@
+.profile-body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+.profile-form {
+    margin-top: 6%;
+    margin-left: 18%;
+    background-image: linear-gradient(to top, #e6e9f0 0%, #eef1f5 100%);    
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+}
+
+.row h4{
+    text-align: center;
+    
+}
+
+
+.profile-gradient-text {
+    margin-top: 5%;
+    font-size: 44px;
+    padding: 30px;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, hsla(259, 100%, 41%, 1) 0%, hsla(185, 70%, 45%, 1) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.profile-Underline{
+    width:100px;
+    height:8px;
+    background: #061098;
+    border-radius: 9px;
+    margin-left: 35%;
+}
+
+.profile-form input,.profile-form select,input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #ccc; 
+    transition: border-color 0.3s;
+    background-image: linear-gradient(to top, #dfe9f3 0%, white 100%);
+
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+select.form-control,
+textarea {
+    width: 90%;
+    margin-left: 5%;
+    border-radius: 10px;
+}
+
+.profile-form input.form-control {
+    margin-top: 8%;
+}
+
+.profile-form input.form-control:focus,.profile-form select.form-control:focus {
+    border-color: #130335ee;
+    outline: none;
+    box-shadow: none;
+}
+
+
+button.profile-submit-button {
+    margin-top: 3%;
+    background: linear-gradient(90deg, hsla(185, 70%, 45%, 1) 0%, hsla(259, 100%, 41%, 1) 100%);
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 16px 32px; 
+    border-radius: 8px; 
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 20px; 
+    font-weight: bold;
+    width: 20%;
+    margin-bottom: 3%;
+}
+
+button.profile-submit-button:hover {
+    background: linear-gradient(90deg, hsla(259, 100%, 41%, 1) 0%, hsla(185, 70%, 45%, 1) 100%);
+}
+
+.profile-form input[type="date"] {
+    color:black;
+}   
+
+.form-control.profile-status{
+    margin-top: 2%;
+    width: 93%;
+    margin-left: 35px;
+}
+

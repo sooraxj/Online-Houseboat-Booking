@@ -1,0 +1,23 @@
+/* AdminDash.css */
+
+.admin-dash-container {
+    display: flex;
+    margin-left: 17%;
+    margin-top: 10%;
+    gap: 100px;
+  }
+  
+  .admin-stat-box {
+    width: 250px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .admin-stat {
+    text-align: center;
+  }
+  
+
+  

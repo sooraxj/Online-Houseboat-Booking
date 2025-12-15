@@ -1,0 +1,185 @@
+.login-container{
+  /* background: url(./Customer/images/b4.jpg); */
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 260px 0px 140px 0px;
+  text-align: center;
+  /* background-image: linear-gradient(to top, #00c6fb 0%, #005bea 100%); */
+  background: #C9CCD3;
+ background-image: linear-gradient(-180deg, rgba(255,255,255,0.50) 0%, rgba(0,0,0,0.50) 100%);
+ background-blend-mode: lighten;
+}
+.login-wrapper {
+  max-width: 450px;
+  margin: 0 auto;
+  margin-top: -9%;
+}
+
+
+.login-form {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-gradient-text {
+  font-size: 44px;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+  /* background: linear-gradient(to right, #061098, #e52e71); */
+  background: linear-gradient(90deg, hsla(185, 70%, 45%, 1) 0%, hsla(259, 100%, 41%, 1) 100%);
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -moz-background-clip: text;
+  color: transparent;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 5%;
+}
+
+.login-Underline {
+  width: 100px;
+  height: 8px;
+  background: #061098;
+  border-radius: 9px;
+  margin-left: 39%;
+}
+
+.login-input-container input[type="email"],
+.login-input-container input[type="password"] {
+  background-color: #000;
+  color: #000000;
+  margin-bottom: 15px; 
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 12%;
+}
+
+.login-input-container {
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #6c757d; 
+}
+
+.login-button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+
+.login-input-container {
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #6c757d; 
+}
+
+.login-navigation-button {
+  margin-left: 7%; 
+}
+
+.login-left{
+  margin-left: -7%; 
+}
+
+.login-right{
+  margin-left: 22%;
+}
+
+button.login-button {
+  margin-top: 3%;
+  background: #ffffff;
+  color: #000000;
+  padding: 10px 20px; 
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 18px; 
+  font-weight: bold;
+  border: 3px solid black;
+}
+
+button.login-button:hover {
+  margin-top: 3%;
+  background: #ffffff;
+  color: green;
+  padding: 10px 20px; 
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 18px; 
+  font-weight: bold;
+  border: 3px solid green;
+}
+
+.login-submit-button{
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, hsla(185, 70%, 45%, 1) 0%, hsla(259, 100%, 41%, 1) 100%);
+
+  /* background: linear-gradient(to right, #061098, #e52e71); */
+  color: #fff;
+  border: none;
+  outline: none;
+  padding: 16px 32px; 
+  border-radius: 8px; 
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 18px; 
+  font-weight: bold;
+  width: 100%;
+
+
+}
+
+.login-submit-button:hover{
+  background: linear-gradient(90deg, hsla(259, 100%, 41%, 1) 0%, hsla(185, 70%, 45%, 1) 100%);
+
+}
+
+.login-input-container input,.login-input-container select {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 16px;
+  border: none;
+  outline: none;
+  border-bottom: 1px solid #ccc; 
+  transition: border-color 0.3s;
+  /* background-image: linear-gradient(to top, #dfe9f3 0%, white 100%); */
+  /* background-image: linear-gradient(-225deg, #FFFEFF 0%, #D7FFFE 100%);    */
+  /* background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%); */
+
+
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"],
+.login-form textarea.form-control,
+.login-form select.form-control {
+    width: 90%;
+    margin-left: 5%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc; 
+    border-radius: 0%;
+    background-color: #ffffff;
+}

@@ -1,0 +1,127 @@
+.Astaff-body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    margin-left: -2%;
+    justify-content: center;
+    height: 100vh;
+}
+
+
+.Astaff-form {
+    margin-top: 6%;
+    /* background-color: #fff; */
+    background-image: linear-gradient(to top, #dfe9f3 0%, white 100%);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width:80%;
+    margin-left: 18%;
+}
+
+
+.Astaff-gradient-text {
+    margin-top:3%;
+    font-size: 44px;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #061098, #e52e71);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+}
+
+.Astaff-Underline{
+    width:100px;
+    height:8px;
+    background: #061098;
+    border-radius: 9px;
+    margin-left: 36%;
+}
+
+.Astaff-form input,.Astaff-form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #ccc; 
+    transition: border-color 0.3s;
+    /* background-image: linear-gradient(to top, #dfe9f3 0%, white 100%); */
+    /* background-image: linear-gradient(-225deg, #FFFEFF 0%, #D7FFFE 100%);    */
+    /* background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%); */
+    background-image: linear-gradient(to top, #dfe9f3 0%, white 100%);
+
+}
+
+.Astaff-form input[type="text"],
+.Astaff-form input[type="email"],
+.Astaff-form input[type="password"],
+.Astaff-form input[type="tel"],
+.Astaff-form input[type="date"],
+.Astaff-form textarea,
+.Astaff-form select.form-control {
+    width: 90%;
+    margin-top: 10%;
+    margin-left: 5%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc; 
+    border-radius: 0%;
+}
+
+input.form-control,select.form-control {
+    margin-top: 8%;
+}
+
+input.form-control:focus,select.form-control:focus {
+    border-color: #130335ee;
+    outline: none;
+    box-shadow: none;
+}
+
+
+button.astaff-submit-button {
+    margin-top: 3%;
+    background: linear-gradient(to right, #061098, #e52e71);
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 16px 32px; 
+    border-radius: 8px; 
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 18px; 
+    font-weight: bold;
+}
+
+button.astaff-submit-button:hover {
+    background: linear-gradient(to right, #1d0465, #dc2cb5);
+}
+
+
+.astaff-date {
+    color:transparent;
+    background: none;
+}
+
+.astaff-placeholder-text {
+    margin-top: -10%;
+    position: relative;
+    top: 11%;
+    left: 7%;
+    pointer-events: none; 
+    transition: 0.2s ease-out;
+    color: #0a0a0a; 
+
+}
+
+.date:focus + .placeholder-text {
+    color:transparent;
+    border: #ffffff;
+    
+}

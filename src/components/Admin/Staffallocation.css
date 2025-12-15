@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.allocation-form {
+    margin-top: 5%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-left: 35%;
+    max-width: 650px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.allocation-gradient-text {
+    margin-top: 5%;
+    font-size: 44px;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #061098, #e52e71);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+}
+
+.allocation-Underline{
+    width:100px;
+    height:8px;
+    background: #061098;
+    border-radius: 9px;
+    margin-left: 42%;
+}
+
+.allocation-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #ccc; 
+    transition: border-color 0.3s;
+}
+
+.allocation-form label{
+    margin-top: 5%;
+}
+
+.allocation-form input[type="text"],
+.allocation-form textarea.form-control,
+.allocation-form select.form-control  {
+    width: 90%;
+    margin-left: 5%;
+    margin-top: 52px;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc; 
+    border-radius: 0%;
+    background: #ffffff;
+}
+
+.allocation-form input[type="date"],
+.allocation-form input[type="time"]{
+    width: 90%;
+    margin-left: 5%;
+    margin-top: 45px;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc; 
+    border-radius: 0%;
+    background: #ffffff;
+}
+
+.allocation-form input{
+
+
+}
+
+.alloc-form::placeholder {
+    color: #000000; 
+  }
+
+.allocation-form input.form-control, .allocation-form textarea.form-control {
+    margin-top: 48px;
+}
+
+.allocation-form input.form-control:focus ,.allocation-form textarea.form-control:focus {
+    border-color: #130335ee;
+    outline: none;
+    box-shadow: none;
+}
+
+button.allocation-submit-button {
+    margin-top: 5%;
+    background: linear-gradient(to right, #061098, #e52e71);
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 16px 32px; 
+    border-radius: 8px; 
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 18px; 
+    font-weight: bold;
+    margin-bottom: 1%;
+    margin-left: 33%;
+}
+
+button.allocation-submit-button:hover {
+    background: linear-gradient(to right, #1d0465, #dc2cb5);
+}
+
+

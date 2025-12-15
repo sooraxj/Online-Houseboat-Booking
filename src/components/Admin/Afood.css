@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.afood-form {
+    margin-top: 8%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-left: 45%;
+    max-width: 400px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.afood-gradient-text {
+    margin-top: 5%;
+    font-size: 44px;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #061098, #e52e71);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+}
+
+.afood-Underline{
+    width:100px;
+    height:8px;
+    background: #061098;
+    border-radius: 9px;
+    margin-left: 38%;
+}
+
+.afood-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #ccc; 
+    transition: border-color 0.3s;
+}
+
+.afood-form input[type="text"],
+.afood-form textarea.form-control,
+.afood-form select.form-control {
+    width: 90%;
+    margin-left: 5%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc; 
+    border-radius: 0%;
+    background-color: #ffffff;
+}
+
+.afood-form input.form-control, .afood-form textarea.form-control {
+    margin-top: 15%;
+}
+
+.afood-form input.form-control:focus ,.afood-form textarea.form-control:focus {
+    border-color: #130335ee;
+    outline: none;
+    box-shadow: none;
+}
+
+button.afood-submit-button {
+    margin-top: 15%;
+    background: linear-gradient(to right, #061098, #e52e71);
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 16px 32px; 
+    border-radius: 8px; 
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 18px; 
+    font-weight: bold;
+    margin-bottom: 10%;
+    margin-left: 29%;
+}
+
+button.afood-submit-button:hover {
+    background: linear-gradient(to right, #1d0465, #dc2cb5);
+}
+
+

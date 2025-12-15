@@ -1,0 +1,94 @@
+
+.card {
+    margin-top: 8%;
+  }
+  
+  .add {
+    margin-left: 90%;
+    margin-top: -5%;
+  }
+  
+  .cust-container{
+    margin-top: 0%;
+  }
+  .cust-container {
+    margin-left: 16%;
+    margin-top: 10%;
+  }
+  
+  .staff-tblHeading {
+    margin-top: 2%;
+    text-align: center;
+    font-size: 44px;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #061098, #e52e71);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  
+  .table-responsive {
+    margin-top: 20px;
+  }
+  
+  .table {
+    width: 100%;
+    margin-bottom: 1rem;
+    background-color: #fff;
+  }
+  .table th{
+    background-color: lightsteelblue;
+    background-color: rgb(225, 222, 222);
+  }
+  
+  .table th,
+  .table td {
+    white-space: nowrap;  
+    overflow: hidden;     
+    text-overflow: ellipsis;  
+    padding: 0.75rem;
+    vertical-align: top;
+    border-top: 1px solid #dee2e6;
+    text-align: center;
+  }
+  
+  .table thead th {
+    vertical-align: bottom;
+    border-bottom: 2px solid #dee2e6;
+  }
+  
+  .table tbody + tbody {
+    border-top: 2px solid #dee2e6;
+  }
+  
+  .table .table {
+    background-color: #fff;
+  }
+  
+  .table-bordered {
+    border: 1px solid #dee2e6;
+  }
+  
+  .table-bordered th,
+  .table-bordered td {
+    border: 1px solid #dee2e6;
+  }
+  
+  
+  .btn-primary {
+    background-color: #28a745;
+    border-color: #28a745;
+  }
+  
+  .btn-primary:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+    color: #fff;
+  
+  }
+  

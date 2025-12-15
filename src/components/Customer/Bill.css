@@ -1,0 +1,76 @@
+.bill-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #e7f1f7;
+    margin-top: 7%;
+
+}
+.bill-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.bill-header h1 {
+    margin: 0;
+    color: #333;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+.logo {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+.bill-company-details {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+}
+.bill-company-details p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #333;
+}
+.bill-details {
+    margin-bottom: 20px;
+}
+.bill-details p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #333;
+}
+.bill-customer-details {
+    margin-bottom: 20px;
+}
+.bill-customer-details p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #333;
+}
+.bill-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+.bill-table th, .bill-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+    color: #333;
+}
+.bill-table th {
+    background-color: #f2f2f2;
+}
+.bill-total {
+    text-align: right;
+    font-size: 18px;
+    color: #333;
+}
+.bill-total-amount {
+    font-weight: bold;
+}

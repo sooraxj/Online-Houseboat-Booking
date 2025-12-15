@@ -1,0 +1,214 @@
+/* Booking.css */
+body{
+  background: #ebeff4;
+}
+
+.Bmain-container{
+  display: flex;
+}
+
+.booking-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 10%;
+    /* background-color: #e4f0fe; */
+    /* visibility: hidden; */
+
+  }
+
+  .booking-container h1{
+    margin-top: 5%;
+  }
+  
+  .booking-container h3{
+    margin-top: 5%;
+  }
+
+  .Pkgavailability {
+    background-color: #ffffff;
+    font-weight: bold;
+    /* margin-left: 19%; */
+    text-align: center;
+    margin-top:15%;
+    font-weight: bold;
+    padding: 10px;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+
+  }
+
+  
+  .available {
+    color: green; 
+  }
+  
+  .not-available {
+    color: red; 
+  }
+  
+  
+
+  .passenger-info{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    /* border: 1px solid #ccc; */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* background-color: #e4f0fe; */
+    margin-top: 10%;
+    margin-left:-17%
+  }
+  
+  .booking-container h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    margin-left:5%;
+    margin-top: 5%;
+  }
+    
+  label {
+    display: block;
+    margin-bottom: 10px;
+  }
+  
+  #selected-date{
+    width: 80%;
+    padding: 8px;
+    margin-top:10%;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    background: #fff;
+    margin-left: 10%;
+    /* border-bottom: 2px solid rgb(3, 1, 70); */
+    border: none;
+  }
+
+ #selected-form-date {
+    width: 80%;
+    padding: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    /* background: #e4f0fe; */
+    border-bottom: 2px solid rgb(3, 1, 70);
+  }
+  
+  .avl-btn {
+    padding: 10px 15px;
+    background: linear-gradient(90deg, hsla(185, 70%, 45%, 1) 0%, hsla(259, 100%, 41%, 1) 100%);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10%;
+    margin-left:35%;
+
+  }
+  
+  .avl-btn:hover {
+    background: linear-gradient(90deg, hsla(259, 100%, 41%, 1) 0%, hsla(185, 70%, 45%, 1) 100%);
+  }
+  
+
+  .avl-chk-hd{
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 8px;
+    margin-bottom: 50px;
+    background: linear-gradient(90deg, hsla(259, 100%, 41%, 1)  10% , hsla(185, 70%, 45%, 1)50%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2%;
+  }
+
+  .pass-dtl-hd{
+    text-align: center;
+    font-size: 38px;
+    padding-bottom: 8px;
+    margin-bottom: 50px;
+    background: linear-gradient(90deg, hsla(259, 100%, 41%, 1)  10% , hsla(185, 70%, 45%, 1)50%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2%;
+  }
+  
+  /* Add Bootstrap styles to the passenger details table */
+  .table {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+  }
+  .passenger-table th{
+    border: none;
+    background: #fff;
+    border-radius: 20px;
+  }
+  .passenger-table td{
+    border-radius: 20px;
+    border: none;
+
+  }
+  .passenger-info input.pcontrol,
+  .passenger-info select.pcontrol
+  {
+    color: rgb(3, 1, 70);
+    border:none;
+    /* border-bottom: 2px solid rgb(3, 1, 70); */
+    border-bottom: 1px solid #ccc;
+    /* font-weight: bold; */
+    outline:none;
+  }
+
+  .passenger-info input.pcontrol:focus  {
+    border:none;
+    border-bottom: 2px solid silver;
+    outline: none;
+  }
+
+  .passenger-info label{
+    font-weight: bold;
+    font-size: 18px;
+    position: absolute;
+  }
+
+  #selected-form-date{
+    margin-left: 18%;
+    margin-top: -5%;
+    background: #fff;
+    border: none;                                         
+  }
+
+  form {
+    margin-bottom: 20px;
+  }
+  
+  .bksub-btn {
+    background: linear-gradient(90deg, hsla(185, 70%, 45%, 1) 0%, hsla(259, 100%, 41%, 1) 100%);
+    margin-left: 1%;
+    font-weight: bold;
+    padding: 10px 15px;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .bksub-btn:hover {
+    background: linear-gradient(90deg, hsla(259, 100%, 41%, 1) 0%, hsla(185, 70%, 45%, 1) 100%);
+  }
+  

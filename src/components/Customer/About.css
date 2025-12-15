@@ -1,0 +1,121 @@
+/* Import a custom font from Google Fonts */
+@import url('https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap');
+
+/* Use a light blue color scheme for the background and text */
+:root {
+  --primary-color: #e0f7fa;
+  --secondary-color: #00bcd4;
+  --text-color: #37474f;
+}
+
+.about-us-page{
+/* background: #00bcd4; */
+}
+
+.intro-section {
+  margin-top: 100px;
+  text-align: center;
+  background: #e0f7fa;
+  height: 30%;
+}
+
+
+.intro-section h1{
+  padding:5%;
+  text-align: center;
+  font-size: 48px;
+  padding-bottom: 8px;
+  margin-bottom: 50px;
+  background: linear-gradient(90deg, hsla(259, 100%, 41%, 1)  10% , hsla(185, 70%, 45%, 1)50%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -moz-background-clip: text;
+  color: transparent;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 2%;
+  }
+  
+
+.intro-section p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  font-weight: bold;
+  padding-bottom: 5%;
+  margin-bottom: -4%;
+}
+
+
+.slider-section {
+  margin-top: 50px;
+}
+
+.slider-section img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+
+.story-section {
+  text-align: center;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 20px;
+  padding: 20px;
+}
+
+.story-section h2 {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.story-section img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.mission-section {
+  text-align: center;
+  background-color: var(--primary-color);
+  padding: 20px;
+}
+
+.highlights-section {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.highlights-section ul {
+  list-style: none;
+  margin: 0;
+}
+
+.highlights-section li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.highlights-section strong {
+  font-weight: 500;
+  margin-right: 10px;
+}
+
+.join-us-section {
+  text-align: center;
+  padding: 20px;
+}
+
+.social-media {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.social-media i {
+  font-size: 2rem;
+  margin: 0 10px;
+}
+

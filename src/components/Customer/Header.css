@@ -1,0 +1,190 @@
+.background-header {
+    background-color: #22b3c1 !important;
+    height: 70px!important;
+    position: fixed!important;
+    top: 0!important;
+    left: 0;
+    right: 0;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15)!important;
+    -webkit-transition: all .5s ease 0s;
+    -moz-transition: all .5s ease 0s;
+    -o-transition: all .5s ease 0s;
+    transition: all .5s ease 0s;
+  }
+  .header-area {
+    background-color: #22b3c1;
+    position: fixed; /* Change from absolute to fixed */
+    height: 100px;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    -webkit-transition: all .5s ease 0s;
+    -moz-transition: all .5s ease 0s;
+    -o-transition: all .5s ease 0s;
+    transition: all .5s ease 0s;
+    border-bottom: 5px solid rgb(255, 255, 255);
+
+  }
+  
+  .header-area .main-nav {
+    background: transparent;
+    display: flex;
+    padding: 0px 30px;
+    
+  }
+  
+  .background-header .main-nav {
+    padding: 0px;
+    background-color: transparent;
+  }
+  
+  .header-area .main-nav .logo {
+    flex-basis: 30%;
+    margin-top: 0%;
+    background-image: url(/public/images/Mlogo.png);
+    background-repeat: no-repeat;
+    -webkit-transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+  }
+  
+  .header-area .main-nav .logo img {
+    width: 159px;
+    height:100px;
+    margin-top: 15px;
+  }
+  
+  .background-header .main-nav .logo img {
+    width: 159px;
+  }
+  
+  .header-area .main-nav .nav {
+    flex-basis: 70%;
+    justify-content: flex-end;
+    vertical-align: middle;
+    margin-top: 30px;
+    margin-right: 0px;
+    -webkit-transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    position: relative;
+    z-index: 999;
+  }
+  
+  .header-area .main-nav .nav li {
+    padding-left: 10px;
+    padding-right: 10px;
+    text-decoration: none;
+  }
+  
+  .header-area .main-nav .nav li a {
+    display: block;
+    font-weight: 400;
+    font-size:17px;
+    text-transform: capitalize;
+    color: #fff;
+    -webkit-transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    border: transparent;
+    padding: 8px 15px;
+    position: relative;
+    border-radius: 18px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .header-area .main-nav .nav li a:hover {
+   color: #000;
+  }
+    
+  
+  .welcome-message2{
+    margin-top: 2%;
+    margin-left: 25%;
+  }
+
+  .welcome-message3{
+    margin-top: 2%;
+    margin-left: 20%;
+  }
+
+  /* Button styling */
+.button-link-nav {
+    display: inline-block;
+    background-color: #ffffff; 
+    padding: 10px 20px;
+    color: #000000; 
+    font-weight: 8px;
+    text-decoration: none;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-right:10px;
+  }
+  
+  .button-link-nav:hover {
+    background-color: #e0e3e6; /* Adjust hover background color */
+  }
+  
+
+  /* Dropdown container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  
+  .dropbtn {
+    background-color: #22b3c1;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+  
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #22b3c1;
+    color: #fff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+  
+  
+  .dropdown-content a {
+    color: #fff;
+    padding: 12px 16px;
+    display: block;
+    text-decoration: none;
+    transition: background-color 0.3s;
+  }
+  
+  .dropdown-content a:hover {
+    background-color: #d3d3d3;
+    color: #000;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  .profile-btn{
+    position: absolute;
+    margin-left: -11%;
+    font-weight: bold;
+    font-size: 40px;
+    color: #ffffff;
+    margin-top: -0.5%;
+  }
